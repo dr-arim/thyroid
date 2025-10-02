@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RootFix Thyroid Health Assessment - Part G</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="brand">
+                <h1 class="brand-title">RootFix</h1>
+                <p class="brand-tagline">Find the root. Fix the cause.</p>
+                <p class="brand-doctor">by Dr. Arim Khan</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <!-- Disclaimer -->
+            <div class="disclaimer">
+                <h3>⚠️ IMPORTANT DISCLAIMER</h3>
+                <p>This quiz is for educational purposes only. Dr. Sabeela is not responsible for any mishap since this assessment is only meant to provide educational information. Always consult with a qualified healthcare professional for medical advice.</p>
+            </div>
+
+            <!-- Quiz Introduction -->
+            <div class="quiz-intro">
+                <h2>Thyroid Health Assessment - Part G</h2>
+                <p>Check all symptoms that apply to you. Your results will be calculated in real-time.</p>
+                
+                <div class="scoring-guide">
+                    <h4>Scoring Guide:</h4>
+                    <div class="score-ranges">
+                        <div class="score-range low">
+                            <span class="range-text">0-3 symptoms</span>
+                            <span class="range-label">Low Risk</span>
+                        </div>
+                        <div class="score-range moderate">
+                            <span class="range-text">3-5 symptoms</span>
+                            <span class="range-label">Moderate Risk</span>
+                        </div>
+                        <div class="score-range high">
+                            <span class="range-text">5+ symptoms</span>
+                            <span class="range-label">High Risk</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Progress Bar -->
+            <div class="progress-section">
+                <div class="progress-header">
+                    <h4>Current Score: <span id="current-score">0</span> / 34</h4>
+                    <div id="risk-indicator" class="risk-indicator low">Low Risk</div>
+                </div>
+                <div class="progress-bar">
+                    <div id="progress-fill" class="progress-fill"></div>
+                </div>
+            </div>
+
+            <!-- Quiz Form -->
+            <form id="quiz-form" class="quiz-form">
+                <div class="symptoms-grid">
+                    <!-- Symptoms will be populated by JavaScript -->
+                </div>
+                
+                <button type="button" id="complete-quiz" class="btn btn--primary btn--lg btn--full-width">
+                    Complete Assessment
+                </button>
+            </form>
+
+            <!-- Results Section -->
+            <div id="results-section" class="results-section hidden">
+                <div class="results-card">
+                    <h3>Your Thyroid Health Assessment Results</h3>
+                    <div id="result-score" class="result-score"></div>
+                    <div id="result-message" class="result-message"></div>
+                    <div id="result-recommendation" class="result-recommendation"></div>
+                </div>
+
+                <!-- Call to Action -->
+                <div class="cta-section">
+                    <h4>Stay Connected for Personalized Guidance!</h4>
+                    <div class="cta-grid">
+                        <div class="cta-card">
+                            <h5>📸 Share Your Results</h5>
+                            <p>Take a screenshot and share it with us on Instagram for personalized guidance in chat!</p>
+                            <button id="screenshot-btn" class="btn btn--secondary">Take Screenshot</button>
+                        </div>
+                        
+                        <div class="cta-card">
+                            <h5>📱 Follow Us</h5>
+                            <p>Subscribe to our Instagram for more health insights and tips!</p>
+                            <a href="https://instagram.com/rootfixinglab" target="_blank" class="btn btn--primary">
+                                Follow @rootfixinglab
+                            </a>
+                        </div>
+                        
+                        <div class="cta-card">
+                            <h5>⭐ VIP Membership</h5>
+                            <p>Become a VIP member for priority DM access and exclusive content!</p>
+                            <button id="vip-info" class="btn btn--outline">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="contact-section">
+                    <h4>Get in Touch</h4>
+                    <div class="contact-grid">
+                        <div class="contact-item">
+                            <span class="contact-label">📧 Email:</span>
+                            <span class="contact-value">roortfixinglab@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">📱 WhatsApp:</span>
+                            <span class="contact-value">+91 99107 23637</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">📱 Instagram:</span>
+                            <span class="contact-value">@rootfixinglab</span>
+                        </div>
+                    </div>
+                </div>
+
+                <button id="retake-quiz" class="btn btn--outline btn--full-width mt-8">
+                    Retake Assessment
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <!-- VIP Info Modal -->
+    <div id="vip-modal" class="modal hidden">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <h4>🌟 VIP Membership Benefits</h4>
+            <ul>
+                <li>Priority access to Dr. Arim Khan's DMs</li>
+                <li>Exclusive health content and tips</li>
+                <li>Personalized guidance and support</li>
+                <li>Early access to new assessments</li>
+                <li>Direct consultation scheduling</li>
+            </ul>
+            <p>Contact us via WhatsApp or Instagram to learn more about becoming a VIP member!</p>
+            <button id="close-modal" class="btn btn--primary">Got it!</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
